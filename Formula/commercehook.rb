@@ -2,26 +2,26 @@
 class Commercehook < Formula
   desc "Inspect, tail and replay webhook deliveries from your terminal"
   homepage "https://commercehook.app/cli"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/commercehook/homebrew-tap/releases/download/cli-v0.3.0/commercehook-darwin-arm64.tar.gz"
-      sha256 "b10b65e3e6110e2ef5cfb3f92a33e9c2ee084ebc81a3e99a5cbcacd6c3358544"
+      url "https://github.com/commercehook/homebrew-tap/releases/download/cli-v0.4.0/commercehook-darwin-arm64.tar.gz"
+      sha256 "d03939e8f5e9d655ec04372799e21cabbe0680eb77cbcf6ee192a6540cb4076f"
     else
-      url "https://github.com/commercehook/homebrew-tap/releases/download/cli-v0.3.0/commercehook-darwin-x64.tar.gz"
-      sha256 "c2705f3685124d941ef08e25dac2a1bbed79dbc016c1eda5b2475d286c2f5a70"
+      url "https://github.com/commercehook/homebrew-tap/releases/download/cli-v0.4.0/commercehook-darwin-x64.tar.gz"
+      sha256 "f18e914edd57f70483fbcf410deda3b45b395fbe0d6fb09f681792263d542f58"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/commercehook/homebrew-tap/releases/download/cli-v0.3.0/commercehook-linux-arm64.tar.gz"
-      sha256 "6e7848696e221c32e77186f90a00bbccb1d2733e66bb109738b100c9e4ff2dd0"
+      url "https://github.com/commercehook/homebrew-tap/releases/download/cli-v0.4.0/commercehook-linux-arm64.tar.gz"
+      sha256 "2cf0f8508f6dfc3020e684e85380a1601d5a5a3aea6b0326706ab0d42eac2138"
     else
-      url "https://github.com/commercehook/homebrew-tap/releases/download/cli-v0.3.0/commercehook-linux-x64.tar.gz"
-      sha256 "4ce4ae5c7761707bab47c3cc2728d7a4349af30a633ddb2fa0d3647d3023baff"
+      url "https://github.com/commercehook/homebrew-tap/releases/download/cli-v0.4.0/commercehook-linux-x64.tar.gz"
+      sha256 "82d5aec3367e86c675b88e5a9f636bc0d7315b5e3d586e9a364fef5f44769567"
     end
   end
 
